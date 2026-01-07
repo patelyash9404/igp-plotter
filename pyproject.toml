@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "igp-plotter"
+version = "0.1.0"
+description = "Python library for decoding and visualizing SBAS IGP grid coverage"
+authors = [
+    { name = "Yash Patel", email = "yashpatel940516@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pandas",
+    "matplotlib",
+    "geopandas",
+    "shapely",
+    "geodatasets"
+]
